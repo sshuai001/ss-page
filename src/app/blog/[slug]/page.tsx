@@ -19,7 +19,7 @@ export default function ArticlePage({ params }: Props) {
   }
 
   return (
-    <article>
+    <article className="max-w-prose mx-auto">
       <div className="mb-12">
         <Link
           href="/blog"

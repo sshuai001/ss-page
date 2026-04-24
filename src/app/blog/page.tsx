@@ -5,7 +5,7 @@ export default function BlogList() {
   const posts = getAllPosts();
 
   return (
-    <div>
+    <div className="max-w-prose mx-auto">
       <div className="flex items-baseline justify-between mb-16">
         <h1 className="font-serif text-5xl italic tracking-tight">Blog</h1>
         <Link

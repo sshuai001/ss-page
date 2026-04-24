@@ -11,15 +11,15 @@ export default function Home() {
     <div className="flex flex-col min-h-screen">
       {/* Hero */}
       <div className="mb-20 animate-fade-up delay-1">
-        <h1 className="font-serif text-6xl sm:text-7xl tracking-tight mb-3 leading-[1.1]">
+        <h1 className="font-serif text-5xl sm:text-6xl md:text-7xl lg:text-8xl tracking-tight mb-3 leading-[1.1]">
           Hello, I&apos;m
           <br />
           <span className="text-ink-accent dark:text-navy-accent">SS</span>
-          <span className="inline-block ml-1 text-4xl sm:text-5xl align-middle">
+          <span className="inline-block ml-1 text-3xl sm:text-4xl md:text-5xl align-middle">
             .
           </span>
         </h1>
-        <p className="text-ink-muted dark:text-navy-muted text-lg mt-4 max-w-md leading-relaxed">
+        <p className="text-ink-muted dark:text-navy-muted text-base sm:text-lg md:text-xl mt-4 max-w-lg leading-relaxed">
           A graduate student focusing on Agent and full-stack development.
         </p>
       </div>

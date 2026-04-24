@@ -29,8 +29,8 @@ export default function RootLayout({
 }) {
   return (
     <html lang="en" className={`${instrument.variable} ${dm.variable}`}>
-      <body className="max-w-prose mx-auto px-6 py-16 font-sans">
-        <nav className="flex justify-between items-center mb-20 animate-fade-up">
+      <body className="mx-auto px-5 sm:px-8 py-10 sm:py-16 font-sans max-w-2xl md:max-w-3xl lg:max-w-4xl xl:max-w-5xl">
+        <nav className="flex justify-between items-center mb-12 sm:mb-20 animate-fade-up">
           <Link
             href="/"
             className="font-serif text-2xl italic tracking-tight hover:opacity-70 transition-opacity"
