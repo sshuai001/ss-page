@@ -6,26 +6,37 @@ export default function BlogList() {
 
   return (
     <div>
-      <div className="flex items-center justify-between mb-12">
-        <h1 className="text-2xl font-bold">Blog</h1>
+      <div className="flex items-baseline justify-between mb-16">
+        <h1 className="font-serif text-5xl italic tracking-tight">Blog</h1>
         <Link
           href="/"
-          className="text-sm text-mono-gray hover:text-mono hover:underline"
+          className="text-sm text-ink-muted dark:text-navy-muted hover:text-ink-accent dark:hover:text-navy-accent transition-colors"
         >
-          ← Home
+          &larr; Home
         </Link>
       </div>
 
-      <div className="divide-y divide-mono-light">
+      <div className="space-y-1">
         {posts.map((post) => (
           <Link
             key={post.slug}
             href={`/blog/${post.slug}`}
-            className="block py-6 first:pt-0"
+            className="group flex items-baseline justify-between py-5
+                       border-b border-ink/5 dark:border-white/5
+                       hover:border-ink-accent dark:hover:border-navy-accent
+                       transition-colors duration-300"
           >
-            <h2 className="text-lg font-bold hover:underline">{post.title}</h2>
-            <p className="text-mono-gray text-sm mt-1">{post.date}</p>
-            <p className="text-mono-gray text-sm mt-2">{post.description}</p>
+            <div>
+              <h2 className="text-lg group-hover:text-ink-accent dark:group-hover:text-navy-accent transition-colors duration-300">
+                {post.title}
+              </h2>
+              <p className="text-ink-muted dark:text-navy-muted text-sm mt-1">
+                {post.description}
+              </p>
+            </div>
+            <span className="text-xs text-ink-muted dark:text-navy-muted ml-4 shrink-0 font-mono">
+              {post.date}
+            </span>
           </Link>
         ))}
       </div>
